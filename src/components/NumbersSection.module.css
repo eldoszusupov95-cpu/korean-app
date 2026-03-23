@@ -1,0 +1,76 @@
+.title {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.desc {
+  color: var(--muted);
+  margin-bottom: 22px;
+  font-size: 0.88rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.groupTitle {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 0.95rem;
+  color: var(--gold);
+  margin-bottom: 14px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.row {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 11px 14px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.row:hover {
+  border-color: var(--gold);
+  transform: translateX(2px);
+}
+
+.digit {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 1.2rem;
+  color: var(--gold);
+  min-width: 48px;
+}
+
+.kr {
+  font-family: 'Noto Serif KR', serif;
+  font-size: 1.15rem;
+}
+
+.rom {
+  font-size: 0.72rem;
+  color: var(--cyan);
+}
+
+.ky {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

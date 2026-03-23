@@ -1,0 +1,294 @@
+.wrap {
+  transition: all 0.5s;
+}
+
+.sleepMode {
+  background: #050508;
+  min-height: 100vh;
+  margin: -24px;
+  padding: 24px;
+  border-radius: 0;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.title {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.desc {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.sleepBtn {
+  padding: 8px 16px;
+  border-radius: 20px;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 0.82rem;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.sleepBtn.sleepActive {
+  background: #1a1a2e;
+  border-color: #4a4a8a;
+  color: #a0a0e0;
+}
+
+.poolRow {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.poolBtn {
+  padding: 7px 16px;
+  border-radius: 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 0.82rem;
+  transition: all 0.2s;
+}
+
+.poolActive {
+  background: var(--cyan);
+  border-color: var(--cyan);
+  color: #000;
+  font-weight: 700;
+}
+
+.speedRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.speedLabel {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.speedBtn {
+  padding: 4px 12px;
+  border-radius: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 0.75rem;
+  transition: all 0.2s;
+}
+
+.speedActive {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #000;
+  font-weight: 700;
+}
+
+.progressBar {
+  height: 3px;
+  background: var(--border);
+  border-radius: 2px;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--cyan), var(--gold));
+  border-radius: 2px;
+  transition: width 0.1s linear;
+}
+
+.card {
+  max-width: 500px;
+  margin: 0 auto 16px;
+  min-height: 220px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, transparent 60%, rgba(76,201,240,0.04));
+  pointer-events: none;
+}
+
+.card:hover {
+  border-color: var(--cyan);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(76,201,240,0.1);
+}
+
+.cardFlipped {
+  border-color: var(--gold);
+  box-shadow: 0 0 30px rgba(244,208,63,0.15);
+}
+
+.sleepMode .card {
+  border-color: #2a2a4a;
+  background: #0d0d1a;
+}
+
+.sleepMode .cardFlipped {
+  box-shadow: 0 0 60px rgba(76,201,240,0.08);
+}
+
+.cardFront, .cardBack {
+  text-align: center;
+  padding: 32px 24px;
+  width: 100%;
+}
+
+.tapHint {
+  font-size: 0.72rem;
+  color: var(--muted);
+  margin-bottom: 16px;
+  letter-spacing: 1px;
+}
+
+.cardKr {
+  font-family: 'Noto Serif KR', serif;
+  font-size: 3.5rem;
+  font-weight: 600;
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+
+.sleepMode .cardKr {
+  color: #c0c0e8;
+}
+
+.cardRom {
+  font-size: 0.9rem;
+  color: var(--cyan);
+  margin-bottom: 4px;
+}
+
+.cardKy {
+  font-size: 1.4rem;
+  color: var(--text);
+  margin-top: 12px;
+  font-weight: 500;
+}
+
+.sleepMode .cardKy {
+  color: #8888b0;
+}
+
+.speakAnim {
+  font-size: 1.5rem;
+  margin-top: 14px;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.4; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+
+.counter {
+  text-align: center;
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin-bottom: 16px;
+  font-family: 'Unbounded', sans-serif;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  max-width: 500px;
+  margin: 0 auto 12px;
+}
+
+.ctrlBtn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
+  cursor: pointer;
+  font-size: 0.82rem;
+  transition: all 0.2s;
+}
+
+.ctrlBtn:hover {
+  border-color: var(--cyan);
+  color: var(--cyan);
+}
+
+.startBtn {
+  background: var(--green);
+  border-color: var(--green);
+  color: #000;
+  font-weight: 700;
+}
+
+.startBtn:hover {
+  opacity: 0.85;
+  color: #000;
+}
+
+.stopBtn {
+  background: var(--red);
+  border-color: var(--red);
+  color: #fff;
+  font-weight: 700;
+}
+
+.stopBtn:hover {
+  opacity: 0.85;
+  color: #fff;
+}
+
+.shuffleBtn {
+  display: block;
+  max-width: 500px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 9px;
+  border-radius: 12px;
+  background: transparent;
+  border: 1px dashed var(--border);
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 0.78rem;
+  transition: all 0.2s;
+}
+
+.shuffleBtn:hover {
+  border-color: var(--purple);
+  color: var(--purple);
+}
